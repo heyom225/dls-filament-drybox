@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Filament Sentinel',
+  title: 'DLS Filament Dry Box',
   description: 'Your modern filament drying solution.',
 };
 

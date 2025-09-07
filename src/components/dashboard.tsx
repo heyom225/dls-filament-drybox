@@ -105,7 +105,7 @@ export default function Dashboard() {
   return (
     <div className="p-4 sm:p-6 lg:p-8 max-w-7xl mx-auto font-body">
       <header className="text-center mb-10">
-        <h1 className="text-5xl font-bold text-primary font-headline tracking-tight">Filament Sentinel</h1>
+        <h1 className="text-5xl font-bold text-primary font-headline tracking-tight">DLS Filament Dry Box</h1>
         <p className="text-muted-foreground mt-2 text-lg">Your modern filament drying solution.</p>
       </header>
 

@@ -1,4 +1,4 @@
-# **App Name**: Filament Sentinel
+# **App Name**: DLS Filament Dry Box
 
 ## Core Features:
 
